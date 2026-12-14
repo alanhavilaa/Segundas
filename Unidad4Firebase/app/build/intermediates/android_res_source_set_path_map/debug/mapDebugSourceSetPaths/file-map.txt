@@ -1,0 +1,10 @@
+mx.edu.moviles.u4firebase.app-res-0 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\generated\res\injectCrashlyticsMappingFileIdDebug
+mx.edu.moviles.u4firebase.app-pngs-1 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\generated\res\pngs\debug
+mx.edu.moviles.u4firebase.app-res-2 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\generated\res\processDebugGoogleServices
+mx.edu.moviles.u4firebase.app-updated_navigation_xml-3 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\generated\updated_navigation_xml\debug
+mx.edu.moviles.u4firebase.app-packageDebugResources-4 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+mx.edu.moviles.u4firebase.app-packageDebugResources-5 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+mx.edu.moviles.u4firebase.app-debug-6 C:\Users\eduar\Desktop\Unidad4Firebase\app\build\intermediates\merged_res\debug\mergeDebugResources
+mx.edu.moviles.u4firebase.app-debug-7 C:\Users\eduar\Desktop\Unidad4Firebase\app\src\debug\res
+mx.edu.moviles.u4firebase.app-main-8 C:\Users\eduar\Desktop\Unidad4Firebase\app\src\main\res
+gradleHome-0 D:\Android\.gradle

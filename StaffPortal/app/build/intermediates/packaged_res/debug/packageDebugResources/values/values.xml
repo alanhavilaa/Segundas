@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light">#F8FAFC</color>
+    <color name="black">#000000</color>
+    <color name="bottom_nav_bg">#E2E8F0</color>
+    <color name="brand_accent">#D97706</color>
+    <color name="brand_border">#3A7D7E</color>
+    <color name="brand_primary">#0F3D3E</color>
+    <color name="brand_selected">#0D9488</color>
+    <color name="brand_surface">#165052</color>
+    <color name="btn_soft_amber_bg">#FEF3C7</color>
+    <color name="btn_soft_teal_bg">#CCFBF1</color>
+    <color name="danger_red">#DC2626</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#0F172A</color>
+    <color name="text_gray">#475569</color>
+    <color name="text_muted_light">#CBD5E1</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">StaffPortal</string>
+    <string name="back_to_login">&lt; Login</string>
+    <string name="bottom_home">Inicio</string>
+    <string name="bottom_profile">Perfil</string>
+    <string name="bottom_settings">Ajustes</string>
+    <string name="btn_back">Regresar</string>
+    <string name="btn_explicit_intent">Ficha Laboral </string>
+    <string name="btn_implicit_intent">Portal Intranet </string>
+    <string name="btn_login">INGRESAR</string>
+    <string name="btn_register">REGISTRAR EMPLEADO</string>
+    <string name="btn_share_info">Compartir Ficha (Intent Implícito)</string>
+    <string name="corporate_url">.</string>
+    <string name="detail_activity_title">Ficha Laboral</string>
+    <string name="detail_body">.</string>
+    <string name="detail_header">Información Oficial del Empleado</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_confirm">Confirmar</string>
+    <string name="dialog_logout_message">¿Deseas cerrar tu sesión laboral?</string>
+    <string name="dialog_logout_title">Logout (AlertDialog)</string>
+    <string name="drawer_header_title">Menú RRHH</string>
+    <string name="error_empty_fields">Por favor completa todos los campos</string>
+    <string name="error_invalid_credentials">Credenciales corporativas incorrectas</string>
+    <string name="fab_content_desc">Registrar asistencia rápida</string>
+    <string name="hint_email">Correo Corporativo</string>
+    <string name="hint_employee_id">No. Empleado / Nómina</string>
+    <string name="hint_fullname">Nombre completo del colaborador</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_reg_email">Correo corporativo</string>
+    <string name="home_topbar_title">Inicio (Home)</string>
+    <string name="language_card_subtitle">Español (ES) / Inglés (EN)</string>
+    <string name="language_card_title">Idioma de la App</string>
+    <string name="lifecycle_prefix">Ciclo de vida: %1$s</string>
+    <string name="link_register">¿Nuevo ingreso? Regístrate aquí</string>
+    <string name="logcat_active">Logcat activo (RRHH_LIFECYCLE)</string>
+    <string name="logcat_tag">RRHH_LIFECYCLE</string>
+    <string name="login_subtitle">Portal Corporativo con Navegación Protegida</string>
+    <string name="login_title">Acceso Empleados</string>
+    <string name="logo_badge_text">EMP
+APP</string>
+    <string name="menu_opt_about">Notificaciones Nómina</string>
+    <string name="menu_opt_profile">Turno Matutino</string>
+    <string name="menu_opt_reset">Modalidad Híbrida</string>
+    <string name="menu_options_title">Menú de opciones</string>
+    <string name="msg_pref_selected">Preferencia laboral seleccionada: %1$s</string>
+    <string name="msg_register_success">Alta de empleado exitosa. Inicia sesión.</string>
+    <string name="nav_home_drawer">Home Screen</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_settings_drawer">Settings Screen</string>
+    <string name="profile_email_label">Correo: %1$s</string>
+    <string name="profile_id_label">No. Empleado: %1$s</string>
+    <string name="profile_pref_label">Preferencia activa: %1$s</string>
+    <string name="profile_title">Expediente del Empleado</string>
+    <string name="register_title">Registro de Empleado</string>
+    <string name="settings_topbar_title">Settings Screen</string>
+    <string name="share_chooser_title">Compartir mediante</string>
+    <string name="share_text_template">Empleado: %1$s | ID: %2$s - StaffPortal RRHH.</string>
+    <string name="snackbar_action">Deshacer</string>
+    <string name="snackbar_message">Asistencia / Acción registrada (Snackbar)</string>
+    <string name="splash_subtitle">Splash Screen API • RRHH</string>
+    <string name="user_avatar_initials">EMP</string>
+    <string name="user_role_default">Colaborador Corporativo</string>
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.StaffPortal</item>
+    </style>
+    <style name="Theme.StaffPortal" parent="Theme.AppCompat.DayNight.NoActionBar"/>
+</resources>

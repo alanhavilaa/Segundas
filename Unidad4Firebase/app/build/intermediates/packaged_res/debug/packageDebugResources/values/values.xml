@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="avatar_circle">#CBD2D9</color>
+    <color name="avatar_glyph">#52606D</color>
+    <color name="bg_lavender">#F7F4FC</color>
+    <color name="border_light">#DCD6E8</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="danger_border">#F28B82</color>
+    <color name="danger_red">#D93025</color>
+    <color name="danger_soft_bg">#FDECEA</color>
+    <color name="purple_accent">#7E3AF2</color>
+    <color name="purple_primary">#6B3FA0</color>
+    <color name="purple_soft">#EAE2F8</color>
+    <color name="rtdb_green_bg">#E6F7ED</color>
+    <color name="rtdb_green_border">#34A853</color>
+    <color name="rtdb_green_text">#137333</color>
+    <color name="text_dark">#1F1B24</color>
+    <color name="text_secondary">#686274</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_contact_title">Add new contact</string>
+    <string name="app_name">Contacts Firebase U4</string>
+    <string name="auth_btn_google">Continuar con Google (SHA-256)</string>
+    <string name="auth_btn_login">Iniciar Sesión</string>
+    <string name="auth_btn_register">Crear Cuenta</string>
+    <string name="auth_email_label">Correo electrónico</string>
+    <string name="auth_err_empty">Ingresa correo y contraseña válidos (mínimo 6 caracteres).</string>
+    <string name="auth_err_google_config">Configura default_web_client_id en strings.xml desde Firebase Console.</string>
+    <string name="auth_logout">Cerrar sesión</string>
+    <string name="auth_ok_badge">Auth OK</string>
+    <string name="auth_password_label">Contraseña (mín. 6 caracteres)</string>
+    <string name="auth_subtitle">Acceso seguro con Play Integrity &amp; SHA-256</string>
+    <string name="auth_title">Firebase Authentication</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_test_crashlytics">! Test Crashlytics</string>
+    <string name="cd_add">Agregar contacto</string>
+    <string name="cd_back">Regresar</string>
+    <string name="cd_delete">Eliminar contacto</string>
+    <string name="cd_edit">Habilitar edición</string>
+    <string name="cd_logout">Cerrar sesión</string>
+    <string name="cd_save">Guardar contacto</string>
+    <string name="cd_search">Buscar</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id" tools:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string>
+    <string name="contacts_title">Contacts (Firestore)</string>
+    <string name="default_web_client_id" translatable="false">REEMPLAZA_CON_TU_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+    <string name="delete_dialog_body_fmt">¿Deseas eliminar a %1$s de Cloud Firestore?</string>
+    <string name="delete_dialog_sub">Esta acción actualizará Realtime DB.</string>
+    <string name="delete_dialog_title">Eliminar registro</string>
+    <string name="edit_contact_title">Edit contact</string>
+    <string name="empty_contacts">No hay contactos registrados. Presiona + para agregar.</string>
+    <string name="field_address">Address (Dirección)</string>
+    <string name="field_city">City (Ciudad)</string>
+    <string name="field_company">Company (Empresa)</string>
+    <string name="field_email">Email (Correo electrónico)</string>
+    <string name="field_first_name">First Name (Nombre)</string>
+    <string name="field_last_name">Last Name (Apellido)</string>
+    <string name="field_phone">Phone (Teléfono)</string>
+    <string name="field_state">State (Estado)</string>
+    <string name="field_zip">Zip (Código Postal)</string>
+    <string name="firebase_database_url" translatable="false">https://empleados-8faab-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">640617969585</string>
+    <string name="google_api_key" translatable="false">AIzaSyBtzQTSgu6Kz7ulb99q-4BiC_hla9Fgdis</string>
+    <string name="google_app_id" translatable="false">1:640617969585:android:52782dc8ea1381c59a6f90</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBtzQTSgu6Kz7ulb99q-4BiC_hla9Fgdis</string>
+    <string name="google_storage_bucket" translatable="false">empleados-8faab.firebasestorage.app</string>
+    <string name="msg_deleted_ok">Registro eliminado de Cloud Firestore y Realtime DB</string>
+    <string name="msg_saved_ok">Registro guardado en Cloud Firestore y Realtime DB</string>
+    <string name="msg_updated_ok">Registro actualizado en Cloud Firestore y Realtime DB</string>
+    <string name="project_id" translatable="false">empleados-8faab</string>
+    <string name="rtdb_status_fmt">Realtime DB: %1$d registros activos en vivo</string>
+    <string name="search_hint">Buscar por nombre o empresa…</string>
+    <string name="validation_required">Completa al menos Nombre, Apellido y Correo.</string>
+    <style name="Theme.Unidad4Firebase" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>

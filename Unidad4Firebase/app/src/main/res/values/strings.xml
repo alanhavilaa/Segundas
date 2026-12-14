@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts Firebase U4</string>
+    <!-- Pega aquí tu Web Client ID de Firebase Console -> Authentication -> Google si usas Google Sign-In -->
+    <string name="default_web_client_id" translatable="false">REEMPLAZA_CON_TU_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+
+    <!-- Autenticación -->
+    <string name="auth_title">Firebase Authentication</string>
+    <string name="auth_subtitle">Acceso seguro con Play Integrity &amp; SHA-256</string>
+    <string name="auth_email_label">Correo electrónico</string>
+    <string name="auth_password_label">Contraseña (mín. 6 caracteres)</string>
+    <string name="auth_btn_login">Iniciar Sesión</string>
+    <string name="auth_btn_register">Crear Cuenta</string>
+    <string name="auth_btn_google">Continuar con Google (SHA-256)</string>
+    <string name="auth_err_empty">Ingresa correo y contraseña válidos (mínimo 6 caracteres).</string>
+    <string name="auth_err_google_config">Configura default_web_client_id en strings.xml desde Firebase Console.</string>
+    <string name="auth_logout">Cerrar sesión</string>
+
+    <!-- Pantalla Principal (Figura 5) -->
+    <string name="contacts_title">Contacts (Firestore)</string>
+    <string name="auth_ok_badge">Auth OK</string>
+    <string name="search_hint">Buscar por nombre o empresa…</string>
+    <string name="rtdb_status_fmt">Realtime DB: %1$d registros activos en vivo</string>
+    <string name="btn_test_crashlytics">! Test Crashlytics</string>
+    <string name="empty_contacts">No hay contactos registrados. Presiona + para agregar.</string>
+
+    <!-- Alta y Edición (Figura 2 y Figura 3) -->
+    <string name="add_contact_title">Add new contact</string>
+    <string name="edit_contact_title">Edit contact</string>
+    <string name="field_first_name">First Name (Nombre)</string>
+    <string name="field_last_name">Last Name (Apellido)</string>
+    <string name="field_phone">Phone (Teléfono)</string>
+    <string name="field_email">Email (Correo electrónico)</string>
+    <string name="field_company">Company (Empresa)</string>
+    <string name="field_state">State (Estado)</string>
+    <string name="field_city">City (Ciudad)</string>
+    <string name="field_address">Address (Dirección)</string>
+    <string name="field_zip">Zip (Código Postal)</string>
+    <string name="validation_required">Completa al menos Nombre, Apellido y Correo.</string>
+    <string name="msg_saved_ok">Registro guardado en Cloud Firestore y Realtime DB</string>
+    <string name="msg_updated_ok">Registro actualizado en Cloud Firestore y Realtime DB</string>
+    <string name="msg_deleted_ok">Registro eliminado de Cloud Firestore y Realtime DB</string>
+
+    <!-- Diálogo Eliminar (Figura 4) -->
+    <string name="delete_dialog_title">Eliminar registro</string>
+    <string name="delete_dialog_body_fmt">¿Deseas eliminar a %1$s de Cloud Firestore?</string>
+    <string name="delete_dialog_sub">Esta acción actualizará Realtime DB.</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_delete">Eliminar</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Regresar</string>
+    <string name="cd_save">Guardar contacto</string>
+    <string name="cd_edit">Habilitar edición</string>
+    <string name="cd_delete">Eliminar contacto</string>
+    <string name="cd_add">Agregar contacto</string>
+    <string name="cd_search">Buscar</string>
+    <string name="cd_logout">Cerrar sesión</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StaffPortal</string>
+    <string name="splash_subtitle">Splash Screen API • HR</string>
+    <string name="logo_badge_text">EMP
+APP</string>
+
+    <!-- Login -->
+    <string name="login_title">Employee Sign In</string>
+    <string name="login_subtitle">Corporate Portal with Protected Navigation</string>
+    <string name="hint_email">Corporate Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">SIGN IN</string>
+    <string name="link_register">New hire? Register here</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_invalid_credentials">Invalid corporate credentials</string>
+
+    <!-- Register -->
+    <string name="back_to_login">&lt; Login</string>
+    <string name="register_title">Employee Registration</string>
+    <string name="hint_fullname">Employee full name</string>
+    <string name="hint_reg_email">Corporate email</string>
+    <string name="hint_employee_id">Employee ID / Payroll No.</string>
+    <string name="btn_register">REGISTER EMPLOYEE</string>
+    <string name="msg_register_success">Employee registered successfully. Please sign in.</string>
+
+    <!-- Navigation & Drawer -->
+    <string name="drawer_header_title">HR Menu</string>
+    <string name="nav_home_drawer">Home Screen</string>
+    <string name="nav_settings_drawer">Settings Screen</string>
+    <string name="nav_logout">Logout</string>
+    <string name="bottom_home">Home</string>
+    <string name="bottom_settings">Settings</string>
+    <string name="bottom_profile">Profile</string>
+
+    <!-- Home -->
+    <string name="home_topbar_title">Home</string>
+    <string name="user_avatar_initials">EMP</string>
+    <string name="user_role_default">Corporate Employee</string>
+    <string name="lifecycle_prefix">Lifecycle: %1$s</string>
+    <string name="logcat_active">Logcat active (RRHH_LIFECYCLE)</string>
+    <string name="btn_explicit_intent">Work Record (Explicit Intent)</string>
+    <string name="btn_implicit_intent">Intranet Portal (Implicit Intent)</string>
+    <string name="fab_content_desc">Quick attendance check-in</string>
+    <string name="snackbar_message">Attendance / Action recorded (Snackbar)</string>
+    <string name="snackbar_action">Undo</string>
+    <string name="corporate_url">.</string>
+
+    <!-- Settings -->
+    <string name="settings_topbar_title">Settings Screen</string>
+    <string name="menu_options_title">Options Menu</string>
+    <string name="menu_opt_profile">Morning Shift</string>
+    <string name="menu_opt_reset">Hybrid Work Mode</string>
+    <string name="menu_opt_about">Payroll Notifications</string>
+    <string name="language_card_title">App Language</string>
+    <string name="language_card_subtitle">Spanish (ES) / English (EN)</string>
+    <string name="msg_pref_selected">Selected work preference: %1$s</string>
+
+    <!-- Profile Tab -->
+    <string name="profile_title">Employee Record</string>
+    <string name="profile_id_label">Employee ID: %1$s</string>
+    <string name="profile_email_label">Email: %1$s</string>
+    <string name="profile_pref_label">Active preference: %1$s</string>
+
+    <!-- Logout Dialog -->
+    <string name="dialog_logout_title">Logout (AlertDialog)</string>
+    <string name="dialog_logout_message">Do you want to end your work session?</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">Confirm</string>
+
+    <!-- Detail Activity (Explicit Intent) -->
+    <string name="detail_activity_title">Work Record</string>
+    <string name="detail_header">Official Employee Information</string>
+    <string name="detail_body">This screen belongs to a second native Activity (DetailActivity) launched via an Explicit Intent from Jetpack Compose, receiving authenticated employee extras.</string>
+    <string name="btn_share_info">Share Badge Info (Implicit Intent)</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="share_text_template">Employee: %1$s | ID: %2$s - StaffPortal HR.</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Logcat Tag -->
+    <string name="logcat_tag">RRHH_LIFECYCLE</string>
+</resources>

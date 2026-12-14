@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "640617969585",
+    "firebase_url": "https://empleados-8faab-default-rtdb.firebaseio.com",
+    "project_id": "empleados-8faab",
+    "storage_bucket": "empleados-8faab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640617969585:android:52782dc8ea1381c59a6f90",
+        "android_client_info": {
+          "package_name": "mx.edu.moviles.u4firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzQTSgu6Kz7ulb99q-4BiC_hla9Fgdis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

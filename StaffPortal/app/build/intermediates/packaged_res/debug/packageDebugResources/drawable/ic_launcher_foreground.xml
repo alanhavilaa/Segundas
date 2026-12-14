@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Maletín corporativo (Icono personalizado Empleados) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,33 L64,33 L64,39 L44,39 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,39 L78,39 C80.2,39 82,40.8 82,43 L82,71 C82,73.2 80.2,75 78,75 L30,75 C27.8,75 26,73.2 26,71 L26,43 C26,40.8 27.8,39 30,39 Z M50,53 L58,53 L58,58 L50,58 Z" />
+</vector>
